@@ -1,4 +1,12 @@
-#Use Cases
+<style type="text/css">
+tab { left-padding: 4em; }
+</style>
+##Use Cases
+
+####Actors:
+1. Manager:
+2. Employee:
+3. Dropper:
 
 ####UC.1.0 - Manage Yard Data:
 
