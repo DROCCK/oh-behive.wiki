@@ -13,11 +13,11 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 ***
 
 ###UC.1.0 - Manage Yard Data:
-**Created by:**
+**Created by:** Robert Wilk
 
-**Actors:**
+**Actors:** A1, A2, A3
 
-**Description:**
+**Description:** Users perform data management operations of data related to a Yard. The system uses a role-based authorization system to ensure only the appropriate actors can perform certain operations.
 
 **Related use cases:**
 
