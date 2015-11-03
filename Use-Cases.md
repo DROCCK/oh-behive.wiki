@@ -74,6 +74,9 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Functional requirements:**
 
+1. See UC.1.0 Functional requirements.
+2. The system shall ensure validity of all related data for the Yard (Owner, DropSite, etc.).
+
 **Non-functional requirements:**
 
 ###UC.1.2 - Read Yard:
