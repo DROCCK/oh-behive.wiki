@@ -29,7 +29,7 @@ tab { left-padding: 4em; }
 
 **Non-functional requirements:**
 
-###UC.1.1:
+###UC.1.1 - Create Yard:
 **Created by:**
 
 **Actors:**
@@ -45,6 +45,75 @@ tab { left-padding: 4em; }
 **Functional requirements:**
 
 **Non-functional requirements:**
+
+###UC.1.2 - Read Yard:
+**Created by:**
+
+**Actors:**
+
+**Description:**
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:**
+
+###UC.1.3 - Update Yard:
+**Created by:**
+
+**Actors:**
+
+**Description:**
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:**
+
+###UC.1.4 - Delete Yard:
+**Created by:**
+
+**Actors:**
+
+**Description:**
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:**
+
+###UC.1.5 - List Yards:
+**Created by:**
+
+**Actors:**
+
+**Description:**
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:**
+
 ***
 
 ###UC.2.0 - Manage Hive Data:
