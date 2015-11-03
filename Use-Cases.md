@@ -473,4 +473,5 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 **Non-functional requirements:** 
 
 1. See UC.4.0 Non-Functional Requirements.
+
 ***
