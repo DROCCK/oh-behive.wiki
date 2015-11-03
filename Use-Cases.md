@@ -10,13 +10,21 @@ tab { left-padding: 4em; }
  
 3. **Dropper:** A dropper is an employee who adds bee hive drop locations in the field while at "Yard" locations. A dropper is limited to performing data management operations on "DropSites" only. 
 
+***
+
 ####UC.1.0 - Manage Yard Data:
 
 ####UC.1.1:
 
+***
+
 ####UC.2.0 - Manage Hive Data:
 
+***
+
 ####UC.3.0 - Manage Nucing Data:
+
+***
 
 ####UC.4.0 - Manage Drop Data:
 ####UC.4.1 - Create Drop Point:
@@ -24,3 +32,5 @@ tab { left-padding: 4em; }
 ####UC.4.3 - Update Drop Point:
 ####UC.4.4 - Delete Drop Point:
 ####UC.4.5 - List Drop Points:
+
+***
