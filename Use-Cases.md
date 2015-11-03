@@ -60,10 +60,17 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 2. The user navigates to the Create Yard interface.
 3. The user enters the required data for a Yard creation.
 4. The user confirms the Yard creation.
-4. System saves the newly created yard to the database and returns the user to the previous page.
-5. User continues using the system or logs out.
+5. System saves the newly created yard to the database and returns the user to the previous page.
+6. User continues using the system or logs out.
 
 **Alternate flow:**
+
+1. The user logs in.
+2. The user navigates to the Create Yard interface.
+3. The user fails to enter all the required data for a Yard creation.
+4. The user confirms the Yard creation.
+4. System warns the user about the errors and returns the user to finish entering the data.
+5. The user continues at step 4 from the typical flow.
 
 **Functional requirements:**
 
