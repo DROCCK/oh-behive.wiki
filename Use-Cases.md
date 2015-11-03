@@ -17,7 +17,7 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Actors:** A1, A2, A3
 
-**Description:** Users perform data management operations of data related to a Yard. The system uses a role-based authorization system to ensure only the appropriate actors can perform certain operations.
+**Description:** Users perform data management operations on data related to a Yard. The system uses a role-based authorization system to ensure only the appropriate actors can perform certain operations.
 
 **Related use cases:** UC1.1, UC1.2, UC1.3, UC1.4, UC1.5
 
@@ -39,7 +39,9 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Functional requirements:**
 
-**Non-functional requirements:**
+**Non-functional requirements:** 
+
+1. The system secures the system from unauthorized access. 
 
 ###UC.1.1 - Create Yard:
 **Created by:**
