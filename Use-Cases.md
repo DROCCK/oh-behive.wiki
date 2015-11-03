@@ -885,7 +885,7 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Description:** Users perform Shipment data management. This system is typically closed to users with administration duties.
 
-**Related use cases:** UC.5.1, UC.5.2, UC.5.3, UC.5.4, UC.5.5
+**Related use cases:** UC.7.1, UC.7.2, UC.7.3, UC.7.4, UC.7.7
 
 **Typical flow:**
 
@@ -914,14 +914,14 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 1. The system secures the system from unauthorized access.
 2. The system will provide a friendly UI to all users.
 
-###UC.5.1 - Create Shipment:
+###UC.7.1 - Create Shipment:
 **Created by:** Kyle Matyac
 
 **Actors:** A1
 
 **Description:** The user creates a new Shipment and all of its related data.
 
-**Related use cases:** UC.5.0
+**Related use cases:** UC.7.0
 
 **Typical flow:**
 
@@ -946,21 +946,21 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Functional requirements:**
 
-1. See UC.5.0 Functional Requirements.
+1. See UC.7.0 Functional Requirements.
 2. The system will ensure valid data during creation of a new Shipment.
 
 **Non-functional requirements:** 
 
-1. See UC.5.0 Non-Functional Requirements.
+1. See UC.7.0 Non-Functional Requirements.
 
-###UC.5.2 - Read Shipment:
+###UC.7.2 - Read Shipment:
 **Created by:** Kyle Matyac
 
 **Actors:** A1, A2
 
 **Description:** The user reads Shipment data.
 
-**Related use cases:** UC5.0
+**Related use cases:** UC7.0
 
 **Typical flow:**
 
@@ -979,21 +979,21 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Functional requirements:**
 
-1. See UC.5.0 Functional Requirements.
+1. See UC.7.0 Functional Requirements.
 2. The system will ensure valid data displayed.
 
 **Non-functional requirements:** 
 
-1. See UC.5.0 Non-Functional Requirements.
+1. See UC.7.0 Non-Functional Requirements.
 
-###UC.5.3 - Update Shipment:
+###UC.7.3 - Update Shipment:
 **Created by:** Kyle Matyac
 
 **Actors:** A1, A2
 
 **Description:** The user changes data currently held within the system to be more accurate.
 
-**Related use cases:** UC.5.0
+**Related use cases:** UC.7.0
 
 **Typical flow:**
 
@@ -1015,22 +1015,22 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Functional requirements:**
 
-1. See UC.5.0 Functional Requirements.
+1. See UC.7.0 Functional Requirements.
 2. The system will ensure user input data is valid for each field.
 3. The system will ensure proper database update functionality.
 
 **Non-functional requirements:** 
 
-1. See UC.5.0 Non-Functional Requirements.
+1. See UC.7.0 Non-Functional Requirements.
 
-###UC.5.4 - Delete Shipment:
+###UC.7.4 - Delete Shipment:
 **Created by:** Kyle Matyac
 
 **Actors:** A1
 
 **Description:** The user deletes aShipment from the database.
 
-**Related use cases:** UC.5.0
+**Related use cases:** UC.7.0
 
 **Typical flow:**
 
@@ -1054,21 +1054,21 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Functional requirements:**
 
-1. See UC.5.0 Functional Requirements.
+1. See UC.7.0 Functional Requirements.
 2. The system will ensure proper database delete functionality.
 
 **Non-functional requirements:** 
 
-1. See UC.5.0 Non-Functional Requirements.
+1. See UC.7.0 Non-Functional Requirements.
 
-###UC.5.5 - List Shipments:
+###UC.7.7 - List Shipments:
 **Created by:** Kyle Matyac
 
 **Actors:** A1
 
 **Description:** The system displays all current Shipments contained in the database.
 
-**Related use cases:** UC.5.0
+**Related use cases:** UC.7.0
 
 **Typical flow:**
 
@@ -1087,12 +1087,12 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Functional requirements:**
 
-1. See UC.5.0 Functional Requirements.
+1. See UC.7.0 Functional Requirements.
 2. The system will ensure valid data displayed.
 
 **Non-functional requirements:** 
 
-1. See UC.5.0 Non-Functional Requirements.
+1. See UC.7.0 Non-Functional Requirements.
 
 ***
 
