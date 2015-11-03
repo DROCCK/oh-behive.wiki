@@ -40,22 +40,28 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 **Functional requirements:**
 
 1. The system shall persist any changes made to the data.
-2. 
 
 **Non-functional requirements:** 
 
 1. The system secures the system from unauthorized access. 
 
 ###UC.1.1 - Create Yard:
-**Created by:**
+**Created by:** Robert Wilk
 
-**Actors:**
+**Actors:** A1
 
-**Description:**
+**Description:** The user can add a Yard including all the related data into the system.
 
-**Related use cases:**
+**Related use cases:** UC.1.0
 
 **Typical flow:**
+
+1. The user logs in.
+2. The user navigates to the Create Yard interface.
+3. The user enters the required data for a Yard creation.
+4. The user confirms the Yard creation.
+4. System saves the newly created yard to the database and returns the user to the previous page.
+5. User continues using the system or logs out.
 
 **Alternate flow:**
 
