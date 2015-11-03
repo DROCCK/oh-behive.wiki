@@ -13,6 +13,21 @@ tab { left-padding: 4em; }
 ***
 
 ####UC.1.0 - Manage Yard Data:
+**Created by:**
+
+**Actors:**
+
+**Description:**
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:**
 
 ####UC.1.1:
 
