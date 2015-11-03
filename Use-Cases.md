@@ -8,7 +8,7 @@ tab { left-padding: 4em; }
 
 2. **Employee:** An employee is a typical day-to-user with permissions to perform a limited set of operations on a limited set of data types. They are not allowed to change user profile data other than their own. They cannot update or delete "Owners", "Yards", nor "Employees".
  
-3. **Dropper:**
+3. **Dropper:** A dropper is an employee who adds bee hive drop locations in the field while at "Yard" locations. A dropper is limited to performing data management operations on "DropSites" only. 
 
 ####UC.1.0 - Manage Yard Data:
 
