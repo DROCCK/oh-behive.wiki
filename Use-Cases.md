@@ -39,6 +39,9 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Functional requirements:**
 
+1. The system shall persist any changes made to the data.
+2. 
+
 **Non-functional requirements:** 
 
 1. The system secures the system from unauthorized access. 
