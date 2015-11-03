@@ -153,21 +153,37 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 ***
 
 ###UC.2.0 - Manage Hive Data:
-**Created by:**
+**Created by:** David Koretsky
 
-**Actors:**
+**Actors:** A1, A2, A3
 
-**Description:**
+**Description:** Users perform data management operations on data related to a Hive. The system uses a role-based authorization system to ensure only the appropriate actors can perform certain operations.
 
-**Related use cases:**
+**Related use cases: None
 
 **Typical flow:**
 
+1. The user logs in.
+2. The user navigates to the appropriate Hive management interface.
+3. The user performs the desired operations on the Hive data.
+4. System carries out desired operations and returns the user to the previous page.
+5. User continues using the system or logs out.
+
 **Alternate flow:**
+
+1. The user logs in.
+2. The user navigates to the appropriate Hive management interface (create, read, update, delete, or list).
+3. The user performs the desired operations on the Hive data.
+4. The user lacks the required role and is prohibited from performing the operation. 
+5. The system notifies the user of the error and returns them to their previous screen.
 
 **Functional requirements:**
 
-**Non-functional requirements:**
+1. The system shall persist any changes made to the data.
+
+**Non-functional requirements:** 
+
+1. The system secures the system from unauthorized access. 
 ***
 
 ###UC.3.0 - Manage Nucing Data:
