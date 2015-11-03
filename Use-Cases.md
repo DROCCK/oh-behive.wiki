@@ -1028,7 +1028,7 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Actors:** A1
 
-**Description:** The user deletes aShipment from the database.
+**Description:** The user deletes a Shipment from the database.
 
 **Related use cases:** UC.7.0
 
