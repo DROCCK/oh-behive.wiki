@@ -885,7 +885,7 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Description:** Users perform Shipment data management. This system is typically closed to users with administration duties.
 
-**Related use cases:** UC.7.1, UC.7.2, UC.7.3, UC.7.4, UC.7.7
+**Related use cases:** UC.7.1, UC.7.2, UC.7.3, UC.7.4, UC.7.5
 
 **Typical flow:**
 
@@ -1061,7 +1061,7 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 1. See UC.7.0 Non-Functional Requirements.
 
-###UC.7.7 - List Shipments:
+###UC.7.5 - List Shipments:
 **Created by:** Kyle Matyac
 
 **Actors:** A1
