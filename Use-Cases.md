@@ -19,9 +19,9 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Description:** Users perform data management operations of data related to a Yard. The system uses a role-based authorization system to ensure only the appropriate actors can perform certain operations.
 
-**Related use cases:**
+**Related use cases:** UC1.1, UC1.2, UC1.3, UC1.4, UC1.5
 
-**Typical flow:**
+**Typical flow:** 
 
 **Alternate flow:**
 
