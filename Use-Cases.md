@@ -4,11 +4,11 @@ tab { left-padding: 4em; }
 ##Use Cases
 
 ###Actors:
-1. **Manager:** A manager has administrator rights and can perform all data management operations on all data types including "User" profiles and "Employee" information.
+A1. **Manager:** A manager has administrator rights and can perform all data management operations on all data types including "User" profiles and "Employee" information.
 
-2. **Employee:** An employee is a typical day-to-user with permissions to perform a limited set of operations on a limited set of data types. They are not allowed to change user profile data other than their own. They cannot update or delete "Owners", "Yards", nor "Employees".
+A2. **Employee:** An employee is a typical day-to-user with permissions to perform a limited set of operations on a limited set of data types. They are not allowed to change user profile data other than their own. They cannot update or delete "Owners", "Yards", nor "Employees".
  
-3. **Dropper:** A dropper is an employee who adds bee hive drop locations in the field while at "Yard" locations. A dropper is limited to performing data management operations on "DropSites" only. 
+A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in the field while at "Yard" locations. A dropper is limited to performing data management operations on "DropSites" only. 
 
 ***
 
