@@ -212,7 +212,7 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Description:** Users perform Drop data management. This system is typically open to all actors to edit at their own discretion.
 
-**Related use cases:** UC4.1, UC4.2, UC4.3, UC4.4, UC4.5
+**Related use cases:** UC.4.1, UC.4.2, UC.4.3, UC.4.4, UC.4.5
 
 **Typical flow:**
 
@@ -232,6 +232,16 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 6. The system redirects the user to the previous page without making any changes.
 7. The user continues using the system.
 
+**Functional requirements:**
+
+1. The system shall persist any changes made to the data.
+
+**Non-functional requirements:** 
+
+1. The system secures the system from unauthorized access.
+2. The system will provide a friendly UI to all users.
+
+
 ###UC.4.1 - Create Drop Point:
 **Created by:** Oscar Solorzano
 
@@ -239,7 +249,7 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Description:** The user creates a new Drop point and all of its related data.
 
-**Related use cases:** UC4.0
+**Related use cases:** UC.4.0
 
 **Typical flow:**
 
@@ -261,6 +271,15 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 6. The user confirms the Drop creation.
 7. System saves the newly created Drop to the database and redirects the user to the previous page.
 8. The user continues using the system. 
+
+**Functional requirements:**
+
+1. See UC.4.0 Functional Requirements.
+2. The system will ensure valid data during creation of a new Drop.
+
+**Non-functional requirements:** 
+
+1. See UC.4.0 Non-Functional Requirements.
 
 ###UC.4.2 - Read Drop Point:
 **Created by:** Oscar Solorzano
@@ -285,6 +304,15 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 2. The user navigates to the Read Drop interface.
 3. The user looks through the current data on the drop and notices a problem.
 4. The user navigates to the Update Drop interface and continues through its typical flow.
+
+**Functional requirements:**
+
+1. See UC.4.0 Functional Requirements.
+2. The system will ensure valid data displayed.
+
+**Non-functional requirements:** 
+
+1. See UC.4.0 Non-Functional Requirements.
 
 ###UC.4.3 - Update Drop Point:
 **Created by:** Oscar Solorzano
@@ -312,6 +340,16 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 4. The user realizes they've made a mistake and cancels the update.
 5. The system makes no changes to the database and redirects the user to the previous page.
 6. The user continues using the system.
+
+**Functional requirements:**
+
+1. See UC.4.0 Functional Requirements.
+2. The system will ensure user input data is valid for each field.
+3. The system will ensure proper database update functionality.
+
+**Non-functional requirements:** 
+
+1. See UC.4.0 Non-Functional Requirements.
 
 ###UC.4.4 - Delete Drop Point:
 **Created by:** Oscar Solorzano
@@ -342,6 +380,15 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 6. The system makes no changes to the database and redirects the user to the previous page.
 7. The user continues using the system.
 
+**Functional requirements:**
+
+1. See UC.4.0 Functional Requirements.
+2. The system will ensure proper database delete functionality.
+
+**Non-functional requirements:** 
+
+1. See UC.4.0 Non-Functional Requirements.
+
 ###UC.4.5 - List Drop Points:
 **Created by:** Oscar Solorzano
 
@@ -365,4 +412,13 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 2. The user navigates to the List Drop interface.
 3. The user checks the validity of the list of drops.
 4. The user continues using the system.
+
+**Functional requirements:**
+
+1. See UC.4.0 Functional Requirements.
+2. The system will ensure valid data displayed.
+
+**Non-functional requirements:** 
+
+1. See UC.4.0 Non-Functional Requirements.
 ***
