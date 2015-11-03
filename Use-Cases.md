@@ -190,105 +190,163 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 ***
 
 ###UC.4.0 - Manage Drop Data:
-**Created by:**
+**Created by:** Oscar Solorzano
 
-**Actors:**
+**Actors:** A1, A2, A3
 
-**Description:**
+**Description:** Users perform Drop data management. This system is typically open to all actors to edit at their own discretion.
 
-**Related use cases:**
+**Related use cases:** UC4.1, UC4.2, UC4.3, UC4.4, UC4.5
 
 **Typical flow:**
 
+1. The user logs in.
+2. The user navigates to one of the Drop management interfaces (create, read, update, delete, or list).
+3. The user performs the desired operations on the Drop data.
+4. System carries out operations and returns user to previous page.
+5. User logs out.
+
 **Alternate flow:**
 
-**Functional requirements:**
-
-**Non-functional requirements:**
+1. The user logs in.
+2. The user navigates to one fo the Drop management interfaces (create, read, update, delete or list).
+3. The user starts to perform a desired operation on a Drop.
+4. The user decides to back away from that decision.
+5. The user presses a cancel button.
+6. The system redirects the user to the previous page without making any changes.
+7. The user continues using the system.
 
 ###UC.4.1 - Create Drop Point:
-**Created by:**
+**Created by:** Oscar Solorzano
 
-**Actors:**
+**Actors:** A1, A2, A3
 
-**Description:**
+**Description:** The user creates a new Drop point and all of its related data.
 
-**Related use cases:**
+**Related use cases:** UC4.0
 
 **Typical flow:**
 
+1. The user logs in.
+2. The user navigates to the Create Drop interface.
+3. The system pre-defines some data for a newly created Drop. Specifically its geographical location.
+4. The user enters the required fields for Drop creation.
+5. The user confirms the Drop creation.
+6. System saves the newly created Drop to the database and redirects the user to the previous page.
+7. The user continues using the system.
+
 **Alternate flow:**
 
-**Functional requirements:**
-
-**Non-functional requirements:**
+1. The user logs in.
+2. The user navigates to the Create Drop interface.
+3. The system predefines some data for a newly created Drop. Specifically its geographical location.
+4. The user enters the required fields for Drop creation.
+5. The user edits the predefined information to make it more accurate.
+6. The user confirms the Drop creation.
+7. System saves the newly created Drop to the database and redirects the user to the previous page.
+8. The user continues using the system. 
 
 ###UC.4.2 - Read Drop Point:
-**Created by:**
+**Created by:** Oscar Solorzano
 
-**Actors:**
+**Actors:** A1, A2, A3
 
-**Description:**
+**Description:** The user reads Drop data.
 
-**Related use cases:**
+**Related use cases:** UC4.0
 
 **Typical flow:**
 
+1. The user logs in.
+2. The user navigates to the Read Drop interface.
+3. The user looks through the current data on the drop.
+4. The user is satisfied with the data they've read.
+5. The user navigates away from the page.
+
 **Alternate flow:**
 
-**Functional requirements:**
-
-**Non-functional requirements:**
+1. The user logs in.
+2. The user navigates to the Read Drop interface.
+3. The user looks through the current data on the drop and notices a problem.
+4. The user navigates to the Update Drop interface and continues through its typical flow.
 
 ###UC.4.3 - Update Drop Point:
-**Created by:**
+**Created by:** Oscar Solorzano
 
-**Actors:**
+**Actors:** A1, A2, A3
 
-**Description:**
+**Description:** The user changes data currently held within the system to be more accurate.
 
-**Related use cases:**
+**Related use cases:** UC4.0
 
 **Typical flow:**
 
+1. The user logs in.
+2. The user navigates to the Update Drop interface.
+3. The user changes data related to that specific drop.
+4. The user accepts the new changes.
+5. The system updates the specified Drop to the database and redirects the user to the previous page.
+6. The user continues using the system.
+
 **Alternate flow:**
 
-**Functional requirements:**
-
-**Non-functional requirements:**
+1. The user logs in.
+2. The user navigates to the Update Drop interface.
+3. The user changes data related to that specific drop.
+4. The user realizes they've made a mistake and cancels the update.
+5. The system makes no changes to the database and redirects the user to the previous page.
+6. The user continues using the system.
 
 ###UC.4.4 - Delete Drop Point:
-**Created by:**
+**Created by:** Oscar Solorzano
 
-**Actors:**
+**Actors:** A1, A2, A3
 
-**Description:**
+**Description:** The user deletes a Drop from the database.
 
-**Related use cases:**
+**Related use cases:** UC4.0
 
 **Typical flow:**
 
+1. The user logs in.
+2. The user navigates to the Delete Drop interface.
+3. The user presses a delete button.
+4. The system prompts the user for confirmation.
+5. The user accepts the confirmation.
+6. The system deletes the Drop from the database and redirects the user to the previous page.
+7. The user continues using the system.
+
 **Alternate flow:**
 
-**Functional requirements:**
-
-**Non-functional requirements:**
+1. The user logs in.
+2. The user navigates to the Delete Drop interface.
+3. The user presses a delete button.
+4. The system prompts the user for confirmation.
+5. The user denies the confirmation.
+6. The system makes no changes to the database and redirects the user to the previous page.
+7. The user continues using the system.
 
 ###UC.4.5 - List Drop Points:
-**Created by:**
+**Created by:** Oscar Solorzano
 
-**Actors:**
+**Actors:** A1, A2, A3
 
-**Description:**
+**Description:** The system displays all current drop locations contained in the database.
 
-**Related use cases:**
+**Related use cases:** UC4.0
 
 **Typical flow:**
 
+1. The user logs in.
+2. The user navigates to the List Drop interface.
+3. The user selects an operation to do on a listed Drop.
+4. The user does their desired operation.
+5. The user continues using the system.
+
 **Alternate flow:**
 
-**Functional requirements:**
-
-**Non-functional requirements:**
-
+1. The user logs in.
+2. The user navigates to the List Drop interface.
+3. The user checks the validity of the list of drops.
+4. The user continues using the system.
 ***
