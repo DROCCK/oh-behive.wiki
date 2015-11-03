@@ -879,6 +879,220 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 ***
 
 ###UC.7.0 - Manage Shipment Data:
+**Created by:** Kyle Matyac
+
+**Actors:** A1
+
+**Description:** Users perform Shipment data management. This system is typically closed to users with administration duties.
+
+**Related use cases:** UC.5.1, UC.5.2, UC.5.3, UC.5.4, UC.5.5
+
+**Typical flow:**
+
+1. The user logs in.
+2. The user navigates to one of the Shipment management interfaces (create, read, update, delete, or list).
+3. The user performs the desired operations on the Shipment data.
+4. System carries out operations and returns user to previous page.
+5. User logs out.
+
+**Alternate flow:**
+
+1. The user logs in.
+2. The user navigates to one of the Shipment management interfaces (create, read, update, delete or list).
+3. The user starts to perform a desired operation on a Shipment.
+4. The user decides to back away from that decision.
+5. The user presses a cancel button.
+6. The system redirects the user to the previous page without making any changes.
+7. The user continues using the system.
+
+**Functional requirements:**
+
+1. The system shall persist any changes made to the data.
+
+**Non-functional requirements:** 
+
+1. The system secures the system from unauthorized access.
+2. The system will provide a friendly UI to all users.
+
+###UC.5.1 - Create Shipment:
+**Created by:** Kyle Matyac
+
+**Actors:** A1
+
+**Description:** The user creates a new Shipment and all of its related data.
+
+**Related use cases:** UC.5.0
+
+**Typical flow:**
+
+1. The user logs in.
+2. The user navigates to the Create Shipment interface.
+3. The system pre-defines some data for a newly created Shipment. Specifically its User data.
+4. The user enters the required fields for Shipment creation.
+5. The user confirms the Shipment creation.
+6. System saves the newly created Shipment to the database and redirects the user to the previous page.
+7. The user continues using the system.
+
+**Alternate flow:**
+
+1. The user logs in.
+2. The user navigates to the Create Shipment interface.
+3. The system predefines some data for a newly created Shipment. Specifically its User data.
+4. The user enters the required fields for Shipment creation.
+5. The user edits the predefined information to make it more accurate.
+6. The user confirms the Shipment creation.
+7. System saves the newly created Shipment to the database and redirects the user to the previous page.
+8. The user continues using the system. 
+
+**Functional requirements:**
+
+1. See UC.5.0 Functional Requirements.
+2. The system will ensure valid data during creation of a new Shipment.
+
+**Non-functional requirements:** 
+
+1. See UC.5.0 Non-Functional Requirements.
+
+###UC.5.2 - Read Shipment:
+**Created by:** Kyle Matyac
+
+**Actors:** A1, A2
+
+**Description:** The user reads Shipment data.
+
+**Related use cases:** UC5.0
+
+**Typical flow:**
+
+1. The user logs in.
+2. The user navigates to the Read Shipment interface.
+3. The user looks through the current data on the Shipment.
+4. The user is satisfied with the data they've read.
+5. The user navigates away from the page.
+
+**Alternate flow:**
+
+1. The user logs in.
+2. The user navigates to the Read Shipment interface.
+3. The user looks through the current data on the Shipment and notices a problem.
+4. The user navigates to the Update Shipment interface and continues through its typical flow.
+
+**Functional requirements:**
+
+1. See UC.5.0 Functional Requirements.
+2. The system will ensure valid data displayed.
+
+**Non-functional requirements:** 
+
+1. See UC.5.0 Non-Functional Requirements.
+
+###UC.5.3 - Update Shipment:
+**Created by:** Kyle Matyac
+
+**Actors:** A1, A2
+
+**Description:** The user changes data currently held within the system to be more accurate.
+
+**Related use cases:** UC.5.0
+
+**Typical flow:**
+
+1. The user logs in.
+2. The user navigates to the Update Shipment interface.
+3. The user changes data related to that specific Shipment.
+4. The user accepts the new changes.
+5. The system updates the specified Shipment to the database and redirects the user to the previous page.
+6. The user continues using the system.
+
+**Alternate flow:**
+
+1. The user logs in.
+2. The user navigates to the Update Shipment interface.
+3. The user changes data related to that specific Shipment.
+4. The user realizes they've made a mistake and cancels the update.
+5. The system makes no changes to the database and redirects the user to the previous page.
+6. The user continues using the system.
+
+**Functional requirements:**
+
+1. See UC.5.0 Functional Requirements.
+2. The system will ensure user input data is valid for each field.
+3. The system will ensure proper database update functionality.
+
+**Non-functional requirements:** 
+
+1. See UC.5.0 Non-Functional Requirements.
+
+###UC.5.4 - Delete Shipment:
+**Created by:** Kyle Matyac
+
+**Actors:** A1
+
+**Description:** The user deletes aShipment from the database.
+
+**Related use cases:** UC.5.0
+
+**Typical flow:**
+
+1. The user logs in.
+2. The user navigates to the Delete Shipment interface.
+3. The user presses a delete button.
+4. The system prompts the user for confirmation.
+5. The user accepts the confirmation.
+6. The system deletes the Shipment from the database and redirects the user to the previous page.
+7. The user continues using the system.
+
+**Alternate flow:**
+
+1. The user logs in.
+2. The user navigates to the Delete Shipment interface.
+3. The user presses a delete button.
+4. The system prompts the user for confirmation.
+5. The user denies the confirmation.
+6. The system makes no changes to the database and redirects the user to the previous page.
+7. The user continues using the system.
+
+**Functional requirements:**
+
+1. See UC.5.0 Functional Requirements.
+2. The system will ensure proper database delete functionality.
+
+**Non-functional requirements:** 
+
+1. See UC.5.0 Non-Functional Requirements.
+
+###UC.5.5 - List Shipments:
+**Created by:** Kyle Matyac
+
+**Actors:** A1
+
+**Description:** The system displays all current Shipments contained in the database.
+
+**Related use cases:** UC.5.0
+
+**Typical flow:**
+
+1. The user logs in.
+2. The user navigates to the List Shipments interface.
+3. The user selects an operation to do on a listed Shipment.
+4. The user does their desired operation.
+5. The user continues using the system.
+
+**Alternate flow:**
+
+1. The user logs in.
+2. The user navigates to the List Shipments interface.
+3. The user checks the validity of the list of Shipments.
+4. The user continues using the system.
+
+**Functional requirements:**
+
+1. See UC.5.0 Functional Requirements.
+2. The system will ensure valid data displayed.
+
+**Non-functional requirements:** 
+
+1. See UC.5.0 Non-Functional Requirements.
 
 ***
 
