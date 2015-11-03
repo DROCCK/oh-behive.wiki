@@ -520,7 +520,7 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Description:** The user reads Drop data.
 
-**Related use cases:** UC4.0
+**Related use cases:** UC.4.0
 
 **Typical flow:**
 
@@ -738,7 +738,7 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Description:** The user reads Employee data.
 
-**Related use cases:** UC5.0
+**Related use cases:** UC.5.0
 
 **Typical flow:**
 
@@ -960,7 +960,7 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Description:** The user reads Shipment data.
 
-**Related use cases:** UC7.0
+**Related use cases:** UC.7.0
 
 **Typical flow:**
 
