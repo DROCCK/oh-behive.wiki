@@ -237,6 +237,23 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 1. The system secures the system from unauthorized access. 
 
+###UC.2.1 - Create Inspection Report:
+**Created by:** 
+
+**Actors:**
+
+**Description:** 
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:** 
+
 ***
 
 ###UC.3.0 - Manage Nucing Data:
@@ -866,5 +883,74 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 ***
 
 ###UC.8.0 - Manage Role Data:
+
+***
+###UC.9.0 - Manage Pollination Information
+**Created by:** 
+
+**Actors:**
+
+**Description:** 
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:** 
+
+###UC.9.1 - Create New Contract
+**Created by:** 
+
+**Actors:**
+
+**Description:** 
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:** 
+
+###UC.9.2 - Mark Yard as Orchard
+**Created by:** 
+
+**Actors:**
+
+**Description:** 
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:** 
+
+###UC.9.2 - Mark Contract as Fulfilled
+**Created by:** 
+
+**Actors:**
+
+**Description:** 
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:** 
 
 ***
