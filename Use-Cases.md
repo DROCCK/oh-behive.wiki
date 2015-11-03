@@ -4,9 +4,11 @@ tab { left-padding: 4em; }
 ##Use Cases
 
 ####Actors:
-1. Manager:
-2. Employee:
-3. Dropper:
+1. **Manager:** A manager has administrator rights and can perform all data management operations on all data types including "User" profiles and "Employee" information.
+
+2. **Employee:** An employee is a typical day-to-user with permissions to perform a limited set of operations on a limited set of data types. They are not allowed to change user profile data other than their own. They cannot update or delete "Owners", "Yards", nor "Employees".
+ 
+3. **Dropper:**
 
 ####UC.1.0 - Manage Yard Data:
 
