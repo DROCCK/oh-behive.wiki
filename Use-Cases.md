@@ -659,10 +659,10 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 1. See UC.5.0 Non-Functional Requirements.
 
-###UC.5.5 - List Drop Points:
+###UC.5.5 - List Employees:
 **Created by:** Robert Wilk
 
-**Actors:** A
+**Actors:** A1
 
 **Description:** The system displays all current employees contained in the database.
 
