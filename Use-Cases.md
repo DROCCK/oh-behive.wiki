@@ -236,24 +236,187 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 **Non-functional requirements:** 
 
 1. The system secures the system from unauthorized access. 
+
 ***
 
 ###UC.3.0 - Manage Nucing Data:
-**Created by:**
+**Created by:** Oscar Solorzano
 
-**Actors:**
+**Actors:** A1, A2
 
-**Description:**
+**Description:** Users perform data management related to Nucing.
 
-**Related use cases:**
+**Related use cases:** UC.3.1, UC.3.2, UC.3.3, UC.3.4
 
 **Typical flow:**
 
+1. User logs in.
+2. User navigates the Nucing dashboard.
+3. User performs desired operations related to nucing.
+4. System carries out operations and returns user to previous page.
+5. User continues using the system.
+
 **Alternate flow:**
+
+1. User logs in.
+2. User navigates the Nucing dashboard.
+3. The user performs desired operations related to nucing.
+4. User lacks the required role and is prohibited from performing the operation.
+5. The system notifies the user of the error and returns them to the previous screen.
 
 **Functional requirements:**
 
+1. The system will persist any changes made to the data.
+
 **Non-functional requirements:**
+
+1. The system secures the system from unauthorized access.
+2. The system provides a friendly and easy to use UI.
+
+###UC.3.1 - Mark a Yard as Nuc Yard
+**Created by:** Oscar Solorzano
+
+**Actors:** A1
+
+**Description:** User marks a yard as a Nuc Yard.
+
+**Related use cases:** UC.3.0
+
+**Typical flow:**
+
+1. User logs in.
+2. User navigates to Yard Create page.
+3. User creates yard according to its flow, and marks it as a Nuc Yard.
+4. User confirms Yard creation.
+5. System save newly created Nuc Yard into database and redirects the user to the previous page.
+6. The user continues using the system.
+
+**Alternate flow:**
+
+1. User logs in.
+2. User navigates to Yard Update page.
+3. User changes current yard to a Nuc Yard.
+4. User confirms change.
+5. System updates newly updated yard to Nuc Yard and redirects the user to the previous screen.
+5. The user continues using the system.
+
+**Functional requirements:**
+
+1. See UC.3.0 Functional Requirements.
+2. The system will ensure valid role before updating or creating a Nuc Yard.
+
+**Non-functional requirements:**
+
+1. See UC.3.0 Non-functional Requirements.
+2. The system will provide an easy way to navigate to yard management pages.
+
+###UC.3.2 - Set a Goal Number of New Hives
+**Created by:** Oscar Solorzano
+
+**Actors:** A1
+
+**Description:** User sets a goal number of new hives for the coming year.
+
+**Related use cases:** UC.3.0
+
+**Typical flow:**
+
+1. User logs in.
+2. User navigates the Nucing dashboard to where they can set/update the goal number of new hives.
+3. User changes current goal.
+4. User confirms change.
+5. System updates current goal number in the database and redirects user to previous page.
+6. User continues using the system.
+
+**Alternate flow:**
+
+1. User logs in.
+2. User navigates the Nucing dashboard to where they can set/update the goal number of new hives.
+3. User changes current goal.
+4. User confirms change.
+5. System recognizes that the user doesn't have the role required to change the goal and rejects the change.
+6. System redirects the user to the previous page without changing the database.
+
+**Functional requirements:**
+
+1. See UC.3.0 Functional Requirements.
+2. The system will ensure valid role before updating goal number of new hives.
+
+**Non-functional requirements:**
+
+1. See UC.3.0 Functional Requirements.
+
+###UC.3.3 - Update Post-Nucing Count
+**Created by:** Oscar Solorzano
+
+**Actors:** A1
+
+**Description:** User updates the hive counts after nucing is complete.
+
+**Related use cases:** UC.3.0
+
+**Typical flow:**
+
+1. User logs in.
+2. User navigates to where they can update the hive counts after nucing is done.
+3. User changes amount.
+4. User confirms change.
+5. System updates current hive count and redirects user to previous page.
+6. User continues using the system.
+
+**Alternate flow:**
+
+1. User logs in.
+2. User navigates to where they can update the hive counts.
+3. User changes amount.
+4. User cancels change.
+5. System redirects user to previous page without making any changes.
+6. User continues using the system.
+
+**Functional requirements:**
+
+1. See UC.3.0 Functional Requirements.
+2. The system will ensure valid role before updating post Nuc hive counts.
+
+**Non-functional requirements:**
+
+1. See UC.3.0 Functional Requirements.
+
+###UC.3.4 - Mark Yard as Queen Checked
+**Created by:** Oscar Solorzano
+
+**Actors:** A1
+
+**Description:** A Nucing yard will display if they are queen checked or not. This use case will ensure someone can make the change between the two states.
+
+**Related use cases:** UC.3.0
+
+**Typical flow:**
+
+1. User logs in.
+2. User navigates the Nuc Yard list to a particular yard that has been queen checked but not marked yet.
+3. User updates Nuc Yard status of being queen checked to true.
+4. User confirms change.
+5. System updates Nuc Yard in the database and redirects user to the previous page.
+6. User continues using the system.
+
+**Alternate flow:**
+
+1. User logs in.
+2. User navigates the Nuc Yard list to a particular yard that has been mistakenly marked as queen checked.
+3. User updates Nuc Yard status of being queen checked to false.
+4. User confims changes.
+5. System updates Nuc Yard in the database and redirects user to the previous page.
+6. User continues using the system.
+
+**Functional requirements:**
+
+1. See UC.3.0 Functional Requirements.
+2. The system will ensure valid role before updating Nuc Yard as queen checked.
+
+**Non-functional requirements:**
+
+1. See UC.3.0 Non-functional Requirements.
 
 ***
 
