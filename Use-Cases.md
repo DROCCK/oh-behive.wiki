@@ -513,7 +513,7 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 2. The system will provide a friendly UI to all users.
 
 ###UC.5.1 - Create Employee:
-**Created by:** Oscar Solorzano
+**Created by:** Robert Wilk
 
 **Actors:** A1
 
