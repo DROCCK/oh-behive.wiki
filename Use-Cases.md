@@ -22,6 +22,7 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 **Related use cases:** UC1.1, UC1.2, UC1.3, UC1.4, UC1.5
 
 **Typical flow:**
+
 1. The user logs in.
 2. The user navigates to the appropriate Yard management interface (create, read, update, delete, or list).
 3. The user performs the desired operations on the Yard data.
@@ -29,6 +30,12 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 5. User continues using the system or logs out.
 
 **Alternate flow:**
+
+1. The user logs in.
+2. The user navigates to the appropriate Yard management interface (create, read, update, delete, or list).
+3. The user performs the desired operations on the Yard data.
+4. The user lacks the required role and is prohibited from performing the operation. 
+5. The system notifies the user of the error and returns them to their previous screen.
 
 **Functional requirements:**
 
