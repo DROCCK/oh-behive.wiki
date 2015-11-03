@@ -475,3 +475,11 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 1. See UC.4.0 Non-Functional Requirements.
 
 ***
+
+###UC.5.0 - Manage Employee Data:
+
+###UC.6.0 - Manage User Data:
+
+###UC.7.0 - Manage Shipment Data:
+
+###UC.8.0 - Manage Role Data:
