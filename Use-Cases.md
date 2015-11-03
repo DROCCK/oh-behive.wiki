@@ -3,7 +3,7 @@ tab { left-padding: 4em; }
 </style>
 ##Use Cases
 
-####Actors:
+###Actors:
 1. **Manager:** A manager has administrator rights and can perform all data management operations on all data types including "User" profiles and "Employee" information.
 
 2. **Employee:** An employee is a typical day-to-user with permissions to perform a limited set of operations on a limited set of data types. They are not allowed to change user profile data other than their own. They cannot update or delete "Owners", "Yards", nor "Employees".
@@ -12,7 +12,7 @@ tab { left-padding: 4em; }
 
 ***
 
-####UC.1.0 - Manage Yard Data:
+###UC.1.0 - Manage Yard Data:
 **Created by:**
 
 **Actors:**
@@ -29,23 +29,160 @@ tab { left-padding: 4em; }
 
 **Non-functional requirements:**
 
-####UC.1.1:
+###UC.1.1:
+**Created by:**
 
+**Actors:**
+
+**Description:**
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:**
 ***
 
-####UC.2.0 - Manage Hive Data:
+###UC.2.0 - Manage Hive Data:
+**Created by:**
 
+**Actors:**
+
+**Description:**
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:**
 ***
 
-####UC.3.0 - Manage Nucing Data:
+###UC.3.0 - Manage Nucing Data:
+**Created by:**
 
+**Actors:**
+
+**Description:**
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:**
 ***
 
-####UC.4.0 - Manage Drop Data:
-####UC.4.1 - Create Drop Point:
-####UC.4.2 - Read Drop Point:
-####UC.4.3 - Update Drop Point:
-####UC.4.4 - Delete Drop Point:
-####UC.4.5 - List Drop Points:
+###UC.4.0 - Manage Drop Data:
+**Created by:**
+
+**Actors:**
+
+**Description:**
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:**
+
+###UC.4.1 - Create Drop Point:
+**Created by:**
+
+**Actors:**
+
+**Description:**
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:**
+
+###UC.4.2 - Read Drop Point:
+**Created by:**
+
+**Actors:**
+
+**Description:**
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:**
+
+###UC.4.3 - Update Drop Point:
+**Created by:**
+
+**Actors:**
+
+**Description:**
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:**
+
+###UC.4.4 - Delete Drop Point:
+**Created by:**
+
+**Actors:**
+
+**Description:**
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:**
+
+###UC.4.5 - List Drop Points:
+**Created by:**
+
+**Actors:**
+
+**Description:**
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:**
 
 ***
