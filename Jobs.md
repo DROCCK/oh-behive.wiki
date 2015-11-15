@@ -29,7 +29,7 @@ Debug fix all previous work
   Remove any erroneous code
   
 ### David:  
-    **Done** Shipment - add weight, truck and load#, carrier, departure and arrival date
+  **Done** Shipment - add weight, truck and load#, carrier, departure and arrival date
 
 ### Rob:
   **Done** Debug fix all previous work 
