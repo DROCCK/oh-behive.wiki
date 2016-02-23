@@ -1099,58 +1099,290 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 ###UC.8.0 - Manage Role Data:
 
 ***
+
 ###UC.9.0 - Manage Pollination Information
-**Created by:** 
+**Created by:** Kyle Matyac
 
-**Actors:**
+**Actors:** A1
 
-**Description:** 
+**Description:** Users perform Contract data management. This system is typically closed to users with administration duties.
 
-**Related use cases:**
-
-**Typical flow:**
-
-**Alternate flow:**
-
-**Functional requirements:**
-
-**Non-functional requirements:** 
-
-###UC.9.1 - Create New Contract
-**Created by:** 
-
-**Actors:**
-
-**Description:** 
-
-**Related use cases:**
+**Related use cases:** UC.9.1, UC.9.2, UC.9.3, UC.9.4, UC.9.5
 
 **Typical flow:**
 
+1. The user logs in.
+2. The user navigates to the Pollination Board
+3. The user performs the desired operations on the Contract data.
+4. System carries out operations and returns user to previous page.
+5. User logs out.
+
 **Alternate flow:**
+
+1. The user logs in.
+2. The user navigates to the Pollination Board
+3. The user starts to perform a desired operation on a Contract.
+4. The user decides to back away from that decision.
+5. The user presses a cancel button.
+6. The system redirects the user to the previous page without making any changes.
+7. The user continues using the system.
 
 **Functional requirements:**
 
+1. The system shall persist any changes made to the data.
+
 **Non-functional requirements:** 
 
-###UC.9.2 - Mark Yard as Orchard
-**Created by:** 
+1. The system secures the system from unauthorized access.
+2. The system will provide a friendly UI to all users.
 
-**Actors:**
+###UC.9.1 - Add Contract
+**Created by:** Kyle Matyac
 
-**Description:** 
+**Actors:** A1
 
-**Related use cases:**
+**Description:** The user adds a new Contract and all of its related data.
+
+**Related use cases:** UC.9.0
 
 **Typical flow:**
 
+1. The user logs in.
+2. The user navigates to Pollination Board interface.
+3. The user clicks "Add Contract" button.
+4. The system pre-defines some data for a newly created Contract. Specifically its User data.
+5. The user enters the required fields for Contract creation.
+6. The user confirms the Contract creation.
+7. System saves the newly created Contract to the database and closes the modal.
+8. The user continues using the system.
+
 **Alternate flow:**
+
+1. The user logs in.
+2. The user navigates to Pollination Board interface.
+3. The user clicks "Add Contract" button.
+4. The system pre-defines some data for a newly created Contract. Specifically its User data.
+5. The user enters the required fields for Contract creation.
+6. The user edits the predefined information to make it more accurate.
+7. The user confirms the Contract creation.
+8. System saves the newly created Contract to the database and closes the modal.
+9. The user continues using the system. 
 
 **Functional requirements:**
 
+1. See UC.9.0 Functional Requirements.
+2. The system will ensure valid data during creation of a new Contract.
+
 **Non-functional requirements:** 
+
+1. See UC.9.0 Non-Functional Requirements.
+
+###UC.9.2 - Read Contract
+**Created by:** Kyle Matyac
+
+**Actors:** A1, A2, A3
+
+**Description:** The user can view the Contract data for a specific contract.
+
+**Related use cases:** UC.9.0
+
+**Typical flow:**
+
+1. The user logs in.
+2. The user navigates to Pollination Board interface.
+3. The user clicks a Contract entry in the Contract table.
+4. The user looks through the current data on the Contract.
+5. The user is satisfied with the data they've read.
+6. The user navigates away from the page.
+
+**Alternate flow:**
+
+1. The user logs in.
+2. The user navigates to Pollination Board interface.
+3. The user clicks a Contract entry in the Contract table.
+4. The user looks through the current data on the Contract and notices a problem.
+5. The user clicks the "edit" icon and continues through its typical flow.
+
+**Functional requirements:**
+
+1. See UC.9.0 Functional Requirements.
+2. The system will ensure valid data displayed.
+
+**Non-functional requirements:** 
+
+1. See UC.9.0 Non-Functional Requirements.
+
+###UC.9.3 - Edit Contract
+**Created by:** Kyle Matyac
+
+**Actors:** A1
+
+**Description:** The user changes data currently held within the system to be more accurate.
+
+**Related use cases:** UC.9.0
+
+**Typical flow:**
+
+1. The user logs in.
+2. The user navigates to Pollination Board interface.
+3. The user clicks the "Edit" icon next to the Contract to be edited.
+4. The user changes data related to that specific Contract.
+5. The user accepts the new changes.
+6. The system updates the specified Contract to the database and closes the modal.
+7. The user continues using the system.
+
+**Alternate flow:**
+
+1. The user logs in.
+2. The user navigates to Pollination Board interface.
+3. The user clicks the "Edit" icon next to the Contract to be edited.
+4. The user changes data related to that specific Contract.
+5. The user realizes he/she has made a mistake and cancels the edit.
+6. The system makes no changes to the database and closes the modal.
+7. The user continues using the system.
+
+**Functional requirements:**
+
+1. See UC.9.0 Functional Requirements.
+2. The system will ensure user input data is valid for each field.
+3. The system will ensure proper database update functionality.
+
+**Non-functional requirements:** 
+
+1. See UC.9.0 Non-Functional Requirements.
+
+###UC.9.4 - Delete Contract
+**Created by:** Kyle Matyac
+
+**Actors:** A1
+
+**Description:** The user deletes a Contract from the database.
+
+**Related use cases:** UC.9.0
+
+**Typical flow:**
+
+1. The user logs in.
+2. The user navigates to Pollination Board interface.
+3. The user clicks the "Delete" icon next to the Contract to be deleted.
+4. The system prompts the user for confirmation.
+5. The user accepts the confirmation.
+6. The system deletes the Contract from the database and closes the modal.
+7. The user continues using the system.
+
+**Alternate flow:**
+
+1. The user logs in.
+2. The user navigates to Pollination Board interface.
+3. The user clicks the "Delete" icon next to the Contract to be deleted.
+4. The system prompts the user for confirmation.
+5. The user denies the confirmation.
+6. The system makes no changes to the database and closes the modal.
+7. The user continues using the system.
+
+**Functional requirements:**
+
+1. See UC.9.0 Functional Requirements.
+2. The system will ensure proper database delete functionality.
+
+**Non-functional requirements:**
+
+1. See UC.9.0 Non-Functional Requirements.
+
+###UC.9.5 - View Contract Shipments
+**Created by:** Kyle Matyac
+
+**Actors:** A1, A2, A3
+
+**Description:** The user can view Shipment data for a specific Contract
+
+**Related use cases:** UC.9.0
+
+**Typical flow:**
+
+1. The user logs in.
+2. The user navigates to Pollination Board interface.
+3. The user clicks a Contract entry in the Contract table.
+4. The user clicks the "Goto Shipments" icon.
+5. The user selects a shipment for more information.
+6. The system directs the user to the selected Shipments page.
+6. The user continues using the system.
+
+**Alternate flow:**
+
+1. The user logs in.
+2. The user navigates to Pollination Board interface.
+3. The user clicks a Contract entry in the Contract table.
+4. The user clicks the "Goto Shipments" icon.
+5. The user changes his/her mind and clicks the cancel button.
+6. The system makes no changes to the database and closes the modal.
+6. The user continues using the system.
+
+**Functional requirements:**
+
+1. See UC.9.0 Functional Requirements.
+2. The system will ensure valid data displayed.
+
+**Non-functional requirements:** 
+
+1. See UC.9.0 Non-Functional Requirements.
+
+###UC.9.6 - View Contract's Orchard's Contacts
+**Created by:** Kyle Matyac
+
+**Actors:** A1, A2, A3
+
+**Description:** The user can view Orchard contact data for a specific Contract.
+
+**Related use cases:** UC.9.0
+
+**Typical flow:**
+
+1. The user logs in.
+2. The user navigates to Pollination Board interface.
+3. The user clicks a Contract entry in the Contract table.
+4. The user clicks the "Contacts" icon.
+5. The user selects a contact for more information.
+6. The system directs the user to the selected Contacts page.
+6. The user continues using the system.
+
+**Alternate flow:**
+
+1. The user logs in.
+2. The user navigates to Pollination Board interface.
+3. The user clicks a Contract entry in the Contract table.
+4. The user clicks the "Contacts" icon.
+5. The user changes his/her mind and clicks the cancel button.
+6. The system makes no changes to the database and closes the modal.
+6. The user continues using the system.
+
+**Functional requirements:**
+
+1. See UC.9.0 Functional Requirements.
+2. The system will ensure valid data displayed.
+
+**Non-functional requirements:** 
+
+1. See UC.9.0 Non-Functional Requirements.
 
 ###UC.9.2 - Mark Contract as Fulfilled
+**Created by:** 
+
+**Actors:**
+
+**Description:** 
+
+**Related use cases:**
+
+**Typical flow:**
+
+**Alternate flow:**
+
+**Functional requirements:**
+
+**Non-functional requirements:** 
+
+###UC.9.3 - Mark Yard as Orchard
 **Created by:** 
 
 **Actors:**
