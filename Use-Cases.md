@@ -1327,7 +1327,7 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 1. See UC.9.0 Non-Functional Requirements.
 
-###UC.9.6 - View Contract's Orchard's Contacts
+###UC.9.6 - View Contract Orchard Contacts
 **Created by:** Kyle Matyac
 
 **Actors:** A1, A2, A3
@@ -1365,7 +1365,7 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 1. See UC.9.0 Non-Functional Requirements.
 
-###UC.9.2 - Mark Contract as Fulfilled
+###UC.9.7 - Mark Contract as Fulfilled
 **Created by:** 
 
 **Actors:**
@@ -1382,7 +1382,7 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Non-functional requirements:** 
 
-###UC.9.3 - Mark Yard as Orchard
+###UC.9.8 - Mark Yard as Orchard
 **Created by:** 
 
 **Actors:**
