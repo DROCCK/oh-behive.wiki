@@ -1382,21 +1382,4 @@ A3. **Dropper:** A dropper is an employee who adds bee hive drop locations in th
 
 **Non-functional requirements:** 
 
-###UC.9.8 - Mark Yard as Orchard
-**Created by:** 
-
-**Actors:**
-
-**Description:** 
-
-**Related use cases:**
-
-**Typical flow:**
-
-**Alternate flow:**
-
-**Functional requirements:**
-
-**Non-functional requirements:** 
-
 ***
